@@ -7,9 +7,9 @@
   --border: rgba(255,255,255,0.08);
   --text: #f0eef8;
   --text-muted: rgba(240,238,248,0.55);
-  --accent: #c084fc;        /* violet-pink */
-  --accent2: #f472b6;       /* rose */
-  --accent3: #34d399;       /* emerald */
+  --accent: #c084fc;      
+  --accent2: #f472b6;      
+  --accent3: #34d399;   
   --gold: #fbbf24;
   --gradient: linear-gradient(135deg, #c084fc 0%, #f472b6 100%);
   --card-blue: linear-gradient(135deg,#60a5fa,#818cf8);
