@@ -33,8 +33,6 @@ The website focuses on:
 - HTML5
 - CSS3
 - JavaScript
-- React.js *(if used)*
-- Tailwind CSS *(if used)*
 
 ---
 
@@ -42,76 +40,12 @@ The website focuses on:
 
 ```bash
 SheCanFoundation/
-│
-├── public/
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── assets/
-│   ├── styles/
-│   └── App.js
-│
-├── package.json
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
 └── README.md
 ```
 
----
-
-## 🚀 Getting Started
-
-### 1️⃣ Clone the Repository
-
-```bash
-git clone https://github.com/RaagShri17/SheCanFoundation.git
-```
-
-### 2️⃣ Navigate to the Project Folder
-
-```bash
-cd SheCanFoundation
-```
-
-### 3️⃣ Install Dependencies
-
-```bash
-npm install
-```
-
-### 4️⃣ Start the Development Server
-
-```bash
-npm start
-```
-
-The application will run locally on:
-
-```bash
-http://localhost:3000
-```
-
-
-```md
-![Homepage](./screenshots/homepage.png)
-```
-
----
-
-## 🎯 Purpose of the Project
-
-The main objective of this project is to provide a strong digital presence for the NGO and help spread awareness about social initiatives focused on women empowerment and support.
-
----
-
-## 🤝 Contribution
-
-Contributions are welcome.
-
-If you'd like to improve the project:
-
-1. Fork the repository
-2. Create a new branch
-3. Make your changes
-4. Submit a Pull Request
 
 ---
 
@@ -129,6 +63,3 @@ LinkedIn : www.linkedin.com/in/raag-shri-546a2837a
 
 ---
 
-## 🔗 Repository
-
-[SheCanFoundation GitHub Repository](https://github.com/RaagShri17/SheCanFoundation)
