@@ -6,8 +6,6 @@ A modern and responsive frontend website developed for **She Can Foundation**, a
 
 ## 🌐 Project Overview
 
-This project is a frontend web application designed to represent the mission and vision of **She Can Foundation** in a clean, user-friendly, and impactful way.
-
 The website focuses on:
 
 - Showcasing the NGO’s mission and initiatives
